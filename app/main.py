@@ -241,7 +241,7 @@ app = FastAPI(title="URL Shortener", version="1.0.0", lifespan=lifespan)
 
 @app.get("/")
 def root() -> dict[str, str]:
-    return {"message": "URL shortener is running"}
+    return ""
 
 
 @app.post("/api/links", response_model=LinkRead, dependencies=[Depends(require_token)], status_code=status.HTTP_201_CREATED)
