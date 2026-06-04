@@ -240,7 +240,7 @@ app = FastAPI(title="URL Shortener", version="1.0.0", lifespan=lifespan)
 
 
 @app.get("/")
-def root() -> dict[str, str]:
+def root():
     return ""
 
 
